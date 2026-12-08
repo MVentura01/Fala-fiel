@@ -51,7 +51,7 @@ function cadastrar(req, res) {
     if (nome == undefined || nome == "") {
         res.status(400).send("Seu nome está undefined!");
     } else if (email == undefined || email == "") {
-        res.status(400).send("Seu email está undefined!");
+        res.status(400).send("Seu email está undefined!");      
     } else if (senha == undefined || senha == "") {
         res.status(400).send("Sua senha está undefined!");
     } else if (confirmarSenha == undefined || confirmarSenha == "") {
